@@ -191,8 +191,10 @@ SOURCE_SCRIPT = (
     "var p=new URLSearchParams(location.search);"
     "function s(n,v){var i=f.querySelector('input[name=\"'+n+'\"]');if(i&&v)i.value=String(v).slice(0,100);}"
     "s('UTM_SOURCE',p.get('utm_source'));s('UTM_MEDIUM',p.get('utm_medium'));s('UTM_CONTENT',p.get('utm_content'));"
-    "try{var h=document.referrer?new URL(document.referrer).hostname:'';"
-    "if(h&&h!==location.hostname)s('REFERRER',h);}catch(e){}})();</script>"
+    # Verweisende Domain: von der .de-Weiterleitung als ?ref= übergeben, sonst aus document.referrer;
+    # eigene Domains zählen nicht als Herkunft.
+    "var r=p.get('ref');if(!r){try{var h=document.referrer?new URL(document.referrer).hostname:'';"
+    "if(h&&!/(^|\\.)lifespanledger\\.(de|com)$/.test(h))r=h;}catch(e){}}s('REFERRER',r);})();</script>"
 )
 
 
