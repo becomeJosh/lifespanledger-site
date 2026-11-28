@@ -456,6 +456,8 @@ def main() -> None:
         print("Achtung, Schriftdateien fehlen in docs/assets:", missing)
     (OUT / "assets" / "style.css").write_text(CSS, encoding="utf-8")
     (OUT / "assets" / "favicon.svg").write_text(FAVICON, encoding="utf-8")
+    # GitHub Pages liest die eigene Domain aus docs/CNAME. Ohne diese Datei geht die Domain-Bindung verloren.
+    (OUT / "CNAME").write_text("lifespanledger.com\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
