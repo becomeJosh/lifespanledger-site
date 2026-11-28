@@ -15,8 +15,8 @@ BASE = "https://lifespanledger.com/"
 
 # Brevo-Formulare. Solange kein Wert eingetragen ist, zeigt die Seite "startet in Kürze".
 NEWSLETTER_ACTION = {
-    "en": "",
-    "de": "",
+    "en": "https://ec202252.sibforms.com/serve/MUIFALYz42z4qpv6ilAvsfYNur0TQJs07U2ZPzG0T54EWHAuKQOhSAf2KvmHIH8AUwlaMbBGIAD5TvQwvqNef7Dr3iUrMoK53gIR9X5N55kMFOL1stNVczLJ6rxxxCBRlmL-2r07EtKmItUbHZg7BELSwGnvJEthnau5eADKzTe7_bnd7vFroSSk6lMfuMJ8QtUZA9HojaFJiihcaw==",
+    "de": "https://ec202252.sibforms.com/serve/MUIFANMOntnRsTGdOoaaYEELFan4ojiICUYvytrj-71pVYn6qQyj5FdNRygxr7-vmuzknyToSFTQSW5bhZ-g8xdRyQbUq7knB7KGIG9ZuY1BOlUIUr75DofcjTJRKpBbv0Ium-FLB0GxeXRrLs9v1wvhWlzEMLYBBtyD_-94RafQKVKQlCMWbiTm3DzndNVBDPLPyxP_D4CFoASJmw==",
 }
 
 CSS = """\
@@ -249,7 +249,7 @@ IMPRINT_DE = """
 <address>ALEF SOLUTIONS LTD<br>Pentadaktylou 45 A2<br>Maroni, 7737 Larnaca<br>Zypern</address>
 <p>Rechtsform: Private Company Limited by Shares nach zyprischem Recht<br>Register: Registrar of Companies, Nikosia · Registernummer HE 488028<br>Vertreten durch: Joshua Theodor Alef (Director)<br>Umsatzsteuer-Identifikationsnummer: CY60314862F</p>
 <h2>Kontakt</h2>
-<p>E-Mail: <a href="mailto:alef@alef-consulting.eu">alef@alef-consulting.eu</a><br>Telefon: <span class="todo">[TELEFONNUMMER]</span></p>
+<p>E-Mail: <a href="mailto:alef@alef-consulting.eu">alef@alef-consulting.eu</a><br>Telefon: <a href="tel:+35794102433">+357 94 102433</a></p>
 <h2>Inhaltlich verantwortlich</h2>
 <p>Joshua Theodor Alef, Anschrift wie oben (§ 18 Abs. 2 Medienstaatsvertrag).</p>
 <h2>Geltungsbereich</h2>
@@ -271,7 +271,7 @@ IMPRINT_EN = """
 <address>ALEF SOLUTIONS LTD<br>Pentadaktylou 45 A2<br>Maroni, 7737 Larnaca<br>Cyprus</address>
 <p>Legal form: private company limited by shares under Cyprus law<br>Register: Registrar of Companies, Nicosia · registration number HE 488028<br>Represented by: Joshua Theodor Alef (Director)<br>VAT ID: CY60314862F</p>
 <h2>Contact</h2>
-<p>Email: <a href="mailto:alef@alef-consulting.eu">alef@alef-consulting.eu</a><br>Phone: <span class="todo">[PHONE NUMBER]</span></p>
+<p>Email: <a href="mailto:alef@alef-consulting.eu">alef@alef-consulting.eu</a><br>Phone: <a href="tel:+35794102433">+357 94 102433</a></p>
 <h2>Responsible for content</h2>
 <p>Joshua Theodor Alef, address as above.</p>
 <h2>Scope</h2>
@@ -307,7 +307,7 @@ PRIVACY_DE = """
 <p>Dabei verarbeiten wir deine E-Mail-Adresse, die gewählte Sprache, Datum und Uhrzeit der Anmeldung und der Bestätigung sowie die dabei übertragene IP-Adresse. Die Angaben zur Anmeldung brauchen wir, um deine Einwilligung nachweisen zu können.</p>
 <p>Wir erfassen, ob eine Ausgabe geöffnet wurde und welche Links angeklickt wurden. So sehen wir, welche Themen gelesen werden.</p>
 <p>Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 Buchst. a DSGVO). Du kannst sie jederzeit widerrufen: über den Abmeldelink in jeder Ausgabe oder mit einer E-Mail an uns. Nach der Abmeldung bleibt deine Adresse auf einer Sperrliste, damit du keine weiteren Ausgaben bekommst.</p>
-<p>Den Versand übernimmt Brevo für uns als Auftragsverarbeiter: Sendinblue SAS (Brevo), 17 rue Salneuve, 75017 Paris, Frankreich. Brevo kann nach eigenen Angaben Dienstleister außerhalb des Europäischen Wirtschaftsraums einsetzen, unter anderem in den USA und in Indien, und sichert solche Übermittlungen mit geeigneten Garantien ab. Mehr dazu steht in der <a href="https://www.brevo.com/de/legal/privacypolicy/">Datenschutzerklärung von Brevo</a>.</p>
+<p>Den Versand übernimmt Brevo für uns als Auftragsverarbeiter: Brevo SAS, 9–17 rue Salneuve, 75017 Paris, Frankreich (Handelsregister Paris 498 019 298). Grundlage ist der Auftragsverarbeitungsvertrag, der Teil der Nutzungsbedingungen von Brevo ist. Brevo speichert die Daten überwiegend auf Servern in der EU. Einzelne Unterauftragnehmer sitzen außerhalb des Europäischen Wirtschaftsraums, unter anderem in den USA, in Indien und in Serbien. Solche Übermittlungen sichert Brevo mit Standardvertragsklauseln der Europäischen Kommission ab, für die USA auch über das EU-U.S. Data Privacy Framework. Mehr dazu steht in den <a href="https://www.brevo.com/legal/termsofuse/">Nutzungsbedingungen von Brevo</a> (Anhang 3) und in der <a href="https://www.brevo.com/de/legal/privacypolicy/">Datenschutzerklärung von Brevo</a>.</p>
 <h2>5. Kontakt per E-Mail</h2>
 <p>Schreibst du uns, verarbeiten wir deine E-Mail-Adresse und den Inhalt deiner Nachricht, um zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f DSGVO. Wir löschen die Nachricht, wenn das Anliegen erledigt ist und keine Aufbewahrungspflicht besteht.</p>
 <h2>6. Kanäle auf Instagram, TikTok und YouTube</h2>
@@ -354,7 +354,7 @@ PRIVACY_EN = """
 <p>We process your email address, the language you chose, the date and time of sign-up and confirmation, and the IP address sent with them. We need the sign-up details to be able to prove your consent.</p>
 <p>We record whether an issue was opened and which links were clicked. This shows us which topics are read.</p>
 <p>The legal basis is your consent (Art. 6(1)(a) GDPR). You can withdraw it at any time: through the unsubscribe link in every issue or by email to us. After you unsubscribe, your address stays on a suppression list so that you receive no further issues.</p>
-<p>Brevo sends the emails for us as a processor: Sendinblue SAS (Brevo), 17 rue Salneuve, 75017 Paris, France. Brevo states that it may use service providers outside the European Economic Area, including in the United States and India, and that it protects such transfers with appropriate safeguards. See the <a href="https://www.brevo.com/legal/privacypolicy/">Brevo privacy policy</a>.</p>
+<p>Brevo sends the emails for us as a processor: Brevo SAS, 9–17 rue Salneuve, 75017 Paris, France (Paris Trade and Companies Register 498 019 298). This is based on the data processing agreement that forms part of Brevo's terms of service. Brevo stores the data mostly on servers in the EU. Some subprocessors are located outside the European Economic Area, including in the United States, India and Serbia. Brevo protects such transfers with the European Commission's standard contractual clauses and, for the United States, also through the EU-U.S. Data Privacy Framework. See Brevo's <a href="https://www.brevo.com/legal/termsofuse/">terms of service</a> (Appendix 3) and the <a href="https://www.brevo.com/legal/privacypolicy/">Brevo privacy policy</a>.</p>
 <h2>5. Contact by email</h2>
 <p>If you write to us, we process your email address and the content of your message in order to reply. The legal basis is Art. 6(1)(f) GDPR. We delete the message once the matter is settled and no retention duty applies.</p>
 <h2>6. Channels on Instagram, TikTok and YouTube</h2>
