@@ -172,9 +172,28 @@ def signup(lang: str, path: str) -> str:
         f'<input id="email" name="EMAIL" type="email" autocomplete="email" required placeholder="{txt["ph"]}"></div>'
         f'<input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">'
         f'<input type="hidden" name="locale" value="{lang}"><input type="hidden" name="html_type" value="simple">'
+        f'{SOURCE_FIELDS}'
         f'<button type="submit">{txt["btn"]}</button></form>'
         f'<p class="small">{txt["info"]}</p>'
+        f'{SOURCE_SCRIPT}'
     )
+
+
+# Herkunft der Anmeldung: versteckte Felder, die Brevo als Kontaktmerkmale speichert
+# (Attribute UTM_SOURCE, UTM_MEDIUM, UTM_CONTENT, REFERRER, in beiden Formularen als optionale Felder angelegt).
+# Das Skript liest nur die Adresse der aufgerufenen Seite und die verweisende Domain.
+# Es speichert nichts im Browser (keine Cookies, kein localStorage) und lädt nichts nach.
+SOURCE_FIELDS = "".join(
+    f'<input type="hidden" name="{n}" value="">' for n in ("UTM_SOURCE", "UTM_MEDIUM", "UTM_CONTENT", "REFERRER")
+)
+SOURCE_SCRIPT = (
+    "<script>(function(){var f=document.querySelector('form.signup');if(!f)return;"
+    "var p=new URLSearchParams(location.search);"
+    "function s(n,v){var i=f.querySelector('input[name=\"'+n+'\"]');if(i&&v)i.value=String(v).slice(0,100);}"
+    "s('UTM_SOURCE',p.get('utm_source'));s('UTM_MEDIUM',p.get('utm_medium'));s('UTM_CONTENT',p.get('utm_content'));"
+    "try{var h=document.referrer?new URL(document.referrer).hostname:'';"
+    "if(h&&h!==location.hostname)s('REFERRER',h);}catch(e){}})();</script>"
+)
 
 
 def home(lang: str, path: str) -> str:
@@ -305,6 +324,7 @@ PRIVACY_DE = """
 <h2>4. Wochenauszug (Newsletter)</h2>
 <p>Den Wochenauszug bekommst du nur, wenn du dich angemeldet und die Anmeldung über den Link in einer Bestätigungs-E-Mail bestätigt hast.</p>
 <p>Dabei verarbeiten wir deine E-Mail-Adresse, die gewählte Sprache, Datum und Uhrzeit der Anmeldung und der Bestätigung sowie die dabei übertragene IP-Adresse. Die Angaben zur Anmeldung brauchen wir, um deine Einwilligung nachweisen zu können.</p>
+<p>Zusätzlich speichern wir bei deiner Anmeldung, über welchen Weg du gekommen bist. Das sind die Kampagnenangaben aus der Adresse des Links (utm_source, utm_medium, utm_content, zum Beispiel „ig“ für Instagram) und der Name der Website, von der du kamst, falls dein Browser ihn mitschickt. Ein kleines Skript auf der Seite liest dafür nur diese Angaben aus. Es setzt keine Cookies und speichert nichts in deinem Browser. So sehen wir, welche Kanäle Leser bringen. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f DSGVO; unser Interesse ist, unsere Kanäle sinnvoll auszuwerten.</p>
 <p>Wir erfassen, ob eine Ausgabe geöffnet wurde und welche Links angeklickt wurden. So sehen wir, welche Themen gelesen werden.</p>
 <p>Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 Buchst. a DSGVO). Du kannst sie jederzeit widerrufen: über den Abmeldelink in jeder Ausgabe oder mit einer E-Mail an uns. Nach der Abmeldung bleibt deine Adresse auf einer Sperrliste, damit du keine weiteren Ausgaben bekommst.</p>
 <p>Den Versand übernimmt Brevo für uns als Auftragsverarbeiter: Brevo SAS, 9–17 rue Salneuve, 75017 Paris, Frankreich (Handelsregister Paris 498 019 298). Grundlage ist der Auftragsverarbeitungsvertrag, der Teil der Nutzungsbedingungen von Brevo ist. Brevo speichert die Daten überwiegend auf Servern in der EU. Einzelne Unterauftragnehmer sitzen außerhalb des Europäischen Wirtschaftsraums, unter anderem in den USA, in Indien und in Serbien. Solche Übermittlungen sichert Brevo mit Standardvertragsklauseln der Europäischen Kommission ab, für die USA auch über das EU-U.S. Data Privacy Framework. Mehr dazu steht in den <a href="https://www.brevo.com/legal/termsofuse/">Nutzungsbedingungen von Brevo</a> (Anhang 3) und in der <a href="https://www.brevo.com/de/legal/privacypolicy/">Datenschutzerklärung von Brevo</a>.</p>
@@ -352,6 +372,7 @@ PRIVACY_EN = """
 <h2>4. Weekly statement (newsletter)</h2>
 <p>You receive the weekly statement only if you signed up and confirmed the sign-up through the link in a confirmation email.</p>
 <p>We process your email address, the language you chose, the date and time of sign-up and confirmation, and the IP address sent with them. We need the sign-up details to be able to prove your consent.</p>
+<p>When you sign up, we also store how you reached us. That is the campaign information in the address of the link you followed (utm_source, utm_medium, utm_content, for example "ig" for Instagram) and the name of the website you came from, if your browser sends it. A small script on the page reads only this information. It sets no cookies and stores nothing in your browser. This shows us which channels bring readers. The legal basis is Art. 6(1)(f) GDPR; our interest is to evaluate our channels sensibly.</p>
 <p>We record whether an issue was opened and which links were clicked. This shows us which topics are read.</p>
 <p>The legal basis is your consent (Art. 6(1)(a) GDPR). You can withdraw it at any time: through the unsubscribe link in every issue or by email to us. After you unsubscribe, your address stays on a suppression list so that you receive no further issues.</p>
 <p>Brevo sends the emails for us as a processor: Brevo SAS, 9–17 rue Salneuve, 75017 Paris, France (Paris Trade and Companies Register 498 019 298). This is based on the data processing agreement that forms part of Brevo's terms of service. Brevo stores the data mostly on servers in the EU. Some subprocessors are located outside the European Economic Area, including in the United States, India and Serbia. Brevo protects such transfers with the European Commission's standard contractual clauses and, for the United States, also through the EU-U.S. Data Privacy Framework. See Brevo's <a href="https://www.brevo.com/legal/termsofuse/">terms of service</a> (Appendix 3) and the <a href="https://www.brevo.com/legal/privacypolicy/">Brevo privacy policy</a>.</p>
