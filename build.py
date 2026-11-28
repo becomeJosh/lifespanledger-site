@@ -169,7 +169,7 @@ def signup(lang: str, path: str) -> str:
         f'<div class="field"><label for="email">{txt["label"]}</label>'
         f'<input id="email" name="EMAIL" type="email" autocomplete="email" required placeholder="{txt["ph"]}"></div>'
         f'<input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">'
-        f'<input type="hidden" name="locale" value="{lang}">'
+        f'<input type="hidden" name="locale" value="{lang}"><input type="hidden" name="html_type" value="simple">'
         f'<button type="submit">{txt["btn"]}</button></form>'
         f'<p class="small">{txt["info"]}</p>'
     )
@@ -454,7 +454,6 @@ def main() -> None:
         print("Achtung, Schriftdateien fehlen in docs/assets:", missing)
     (OUT / "assets" / "style.css").write_text(CSS, encoding="utf-8")
     (OUT / "assets" / "favicon.svg").write_text(FAVICON, encoding="utf-8")
-    (OUT / ".nojekyll").write_text("", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
