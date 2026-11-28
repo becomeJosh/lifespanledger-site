@@ -38,6 +38,7 @@ a{color:var(--ink);text-underline-offset:.2em}
 a:hover{color:var(--accent)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 h1,h2,h3,p{margin:0}
+h1,h2{overflow-wrap:break-word}
 .skip{position:absolute;left:-9999px;top:16px;padding:12px 16px;background:var(--accent);color:var(--bg);font-weight:700;border-radius:6px}
 .skip:focus{left:16px}
 .wrap{max-width:1040px;margin:0 auto;padding:32px 24px 56px;display:flex;flex-direction:column;gap:72px}
@@ -91,6 +92,7 @@ a.row .h{font-family:var(--mono);font-size:1rem}
 .prose h2{font-size:1.5rem;margin-top:20px}
 .prose p,.prose li,.prose address{font-size:1.0625rem;line-height:1.6}
 .prose address{font-style:normal}
+.prose a{overflow-wrap:anywhere}
 .prose ul{margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:6px}
 .prose .meta{color:var(--muted);font-size:1rem}
 .todo{background:#FFD166;color:#0F2A20;padding:0 6px;border-radius:3px;font-weight:700}
@@ -286,7 +288,7 @@ IMPRINT_EN = """
 PRIVACY_DE = """
 <div class="prose">
 <p class="kicker">Rechtliches</p>
-<h1>Datenschutzerklärung</h1>
+<h1>Datenschutz&shy;erklärung</h1>
 <p class="meta">Stand: November 2026</p>
 <h2>1. Verantwortlicher</h2>
 <address>ALEF SOLUTIONS LTD<br>Pentadaktylou 45 A2<br>Maroni, 7737 Larnaca<br>Zypern<br>E-Mail: <a href="mailto:alef@alef-consulting.eu">alef@alef-consulting.eu</a></address>
