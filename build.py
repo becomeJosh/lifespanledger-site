@@ -220,6 +220,7 @@ def home(lang: str, path: str) -> str:
             "h2c": "Kanäle",
             "channels": [
                 ("Instagram", "@lifespanledger_de", "https://www.instagram.com/lifespanledger_de/"),
+                ("Facebook", "Lifespan Ledger Deutsch", "https://www.facebook.com/profile.php?id=61596876159102"),
                 ("TikTok", "@lifespanledger_de", "https://www.tiktok.com/@lifespanledger_de"),
                 ("YouTube", "@lifespanledger_de", "https://www.youtube.com/@lifespanledger_de"),
             ],
@@ -245,6 +246,7 @@ def home(lang: str, path: str) -> str:
             "h2c": "Channels",
             "channels": [
                 ("Instagram", "@lifespanledger", "https://www.instagram.com/lifespanledger/"),
+                ("Facebook", "Lifespan Ledger", "https://www.facebook.com/profile.php?id=61596693706976"),
                 ("TikTok", "@lifespanledger", "https://www.tiktok.com/@lifespanledger"),
                 ("YouTube", "@LifespanLedger", "https://www.youtube.com/@LifespanLedger"),
             ],
@@ -274,7 +276,7 @@ IMPRINT_DE = """
 <h2>Inhaltlich verantwortlich</h2>
 <p>Joshua Theodor Alef, Anschrift wie oben (§ 18 Abs. 2 Medienstaatsvertrag).</p>
 <h2>Geltungsbereich</h2>
-<p>Dieses Impressum gilt auch für die Profile von Lifespan Ledger auf Instagram, TikTok und YouTube.</p>
+<p>Dieses Impressum gilt auch für die Profile von Lifespan Ledger auf Instagram, Facebook, TikTok und YouTube.</p>
 <h2>Keine medizinische Beratung</h2>
 <p>Lifespan Ledger berichtet über Forschung. Die Einträge sind keine medizinische Beratung und ersetzen nicht das Gespräch mit einer Ärztin oder einem Arzt. Ändere Medikamente oder Behandlungen nicht auf Grundlage dieser Inhalte.</p>
 <h2>Links auf andere Websites</h2>
@@ -296,7 +298,7 @@ IMPRINT_EN = """
 <h2>Responsible for content</h2>
 <p>Joshua Theodor Alef, address as above.</p>
 <h2>Scope</h2>
-<p>This legal notice also applies to the Lifespan Ledger profiles on Instagram, TikTok and YouTube.</p>
+<p>This legal notice also applies to the Lifespan Ledger profiles on Instagram, Facebook, TikTok and YouTube.</p>
 <h2>No medical advice</h2>
 <p>Lifespan Ledger reports on research. The entries are not medical advice and do not replace a conversation with a doctor. Do not change medication or treatment on the basis of this content.</p>
 <h2>Links to other websites</h2>
@@ -332,9 +334,10 @@ PRIVACY_DE = """
 <p>Den Versand übernimmt Brevo für uns als Auftragsverarbeiter: Brevo SAS, 9–17 rue Salneuve, 75017 Paris, Frankreich (Handelsregister Paris 498 019 298). Grundlage ist der Auftragsverarbeitungsvertrag, der Teil der Nutzungsbedingungen von Brevo ist. Brevo speichert die Daten überwiegend auf Servern in der EU. Einzelne Unterauftragnehmer sitzen außerhalb des Europäischen Wirtschaftsraums, unter anderem in den USA, in Indien und in Serbien. Solche Übermittlungen sichert Brevo mit Standardvertragsklauseln der Europäischen Kommission ab, für die USA auch über das EU-U.S. Data Privacy Framework. Mehr dazu steht in den <a href="https://www.brevo.com/legal/termsofuse/">Nutzungsbedingungen von Brevo</a> (Anhang 3) und in der <a href="https://www.brevo.com/de/legal/privacypolicy/">Datenschutzerklärung von Brevo</a>.</p>
 <h2>5. Kontakt per E-Mail</h2>
 <p>Schreibst du uns, verarbeiten wir deine E-Mail-Adresse und den Inhalt deiner Nachricht, um zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f DSGVO. Wir löschen die Nachricht, wenn das Anliegen erledigt ist und keine Aufbewahrungspflicht besteht.</p>
-<h2>6. Kanäle auf Instagram, TikTok und YouTube</h2>
+<h2>6. Kanäle auf Instagram, Facebook, TikTok und YouTube</h2>
 <p>Diese Website verlinkt unsere Kanäle, bettet aber keine Inhalte der Plattformen ein. Daten gehen erst an eine Plattform, wenn du einen der Links anklickst.</p>
-<p>Auf den Plattformen gelten deren Datenschutzerklärungen: Instagram (Meta Platforms Ireland Limited), TikTok (TikTok Technology Limited, Irland) und YouTube (Google Ireland Limited). Die Plattformen zeigen uns zusammengefasste Statistiken, zum Beispiel Aufrufe und Reichweite. Einzelne Personen erkennen wir darin nicht.</p>
+<p>Auf den Plattformen gelten deren Datenschutzerklärungen: Instagram und Facebook (Meta Platforms Ireland Limited), TikTok (TikTok Technology Limited, Irland) und YouTube (Google Ireland Limited). Die Plattformen zeigen uns zusammengefasste Statistiken, zum Beispiel Aufrufe und Reichweite. Einzelne Personen erkennen wir darin nicht.</p>
+<p>Für die Statistiken unserer Facebook-Seiten (Seiten-Insights) sind wir gemeinsam mit Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland, verantwortlich (Art. 26 DSGVO). Was dabei gilt, regelt die <a href="https://www.facebook.com/legal/terms/page_controller_addendum">Vereinbarung von Meta zu Seiten-Insights</a>. Danach übernimmt Meta die Hauptverantwortung für diese Verarbeitung, auch für Anfragen zu deinen Rechten. Rechtsgrundlage für unseren Teil ist Art. 6 Abs. 1 Buchst. f DSGVO; unser Interesse ist, die Reichweite unserer Seiten auszuwerten.</p>
 <h2>7. Speicherdauer</h2>
 <p>Wir speichern personenbezogene Daten nur so lange, wie es für den jeweiligen Zweck nötig ist oder das Gesetz es verlangt. Daten zum Wochenauszug speichern wir bis zu deiner Abmeldung, den Nachweis der Einwilligung darüber hinaus, solange wir ihn zur Verteidigung gegen Ansprüche brauchen können.</p>
 <h2>8. Deine Rechte</h2>
@@ -380,9 +383,10 @@ PRIVACY_EN = """
 <p>Brevo sends the emails for us as a processor: Brevo SAS, 9–17 rue Salneuve, 75017 Paris, France (Paris Trade and Companies Register 498 019 298). This is based on the data processing agreement that forms part of Brevo's terms of service. Brevo stores the data mostly on servers in the EU. Some subprocessors are located outside the European Economic Area, including in the United States, India and Serbia. Brevo protects such transfers with the European Commission's standard contractual clauses and, for the United States, also through the EU-U.S. Data Privacy Framework. See Brevo's <a href="https://www.brevo.com/legal/termsofuse/">terms of service</a> (Appendix 3) and the <a href="https://www.brevo.com/legal/privacypolicy/">Brevo privacy policy</a>.</p>
 <h2>5. Contact by email</h2>
 <p>If you write to us, we process your email address and the content of your message in order to reply. The legal basis is Art. 6(1)(f) GDPR. We delete the message once the matter is settled and no retention duty applies.</p>
-<h2>6. Channels on Instagram, TikTok and YouTube</h2>
+<h2>6. Channels on Instagram, Facebook, TikTok and YouTube</h2>
 <p>This website links to our channels but embeds no content from the platforms. Data reaches a platform only when you click one of the links.</p>
-<p>On the platforms, their privacy policies apply: Instagram (Meta Platforms Ireland Limited), TikTok (TikTok Technology Limited, Ireland) and YouTube (Google Ireland Limited). The platforms show us aggregated statistics such as views and reach. We cannot identify individual people in them.</p>
+<p>On the platforms, their privacy policies apply: Instagram and Facebook (Meta Platforms Ireland Limited), TikTok (TikTok Technology Limited, Ireland) and YouTube (Google Ireland Limited). The platforms show us aggregated statistics such as views and reach. We cannot identify individual people in them.</p>
+<p>For the statistics of our Facebook pages (Page Insights), we are joint controllers with Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Ireland (Art. 26 GDPR). The terms are set out in Meta's <a href="https://www.facebook.com/legal/terms/page_controller_addendum">Page Insights Controller Addendum</a>. Under it, Meta takes primary responsibility for this processing, including requests about your rights. The legal basis for our part is Art. 6(1)(f) GDPR; our interest is to evaluate the reach of our pages.</p>
 <h2>7. Retention</h2>
 <p>We keep personal data only as long as the purpose requires or the law demands. We keep data for the weekly statement until you unsubscribe, and the proof of consent beyond that for as long as we may need it to defend against claims.</p>
 <h2>8. Your rights</h2>
